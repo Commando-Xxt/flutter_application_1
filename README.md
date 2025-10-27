@@ -1,16 +1,19 @@
-# flutter_application_1
+# 📝 تطبيق مهام (Flutter ToDo App)
 
-A new Flutter project.
+تطبيق بسيط لإدارة المهام اليومية (ToDo App) تم تطويره باستخدام Flutter. هذا المشروع هو جزء من متطلبات مشروع التخرج.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## الميزات الرئيسية
 
-A few resources to get you started if this is your first Flutter project:
+* **إضافة مهام:** إضافة مهمة جديدة عبر نافذة منبثقة.
+* **إكمال المهام:** وضع علامة صح على المهام المنجزة.
+* **حذف المهام:** حذف أي مهمة عن طريق سحبها إلى اليسار.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## التقنيات المستخدمة
+
+* **Flutter:** إطار العمل الأساسي لبناء التطبيق.
+* **Dart:** لغة البرمجة المستخدمة.
+* **flutter_slidable:** الحزمة المستخدمة لتفعيل ميزة "السحب للحذف".
